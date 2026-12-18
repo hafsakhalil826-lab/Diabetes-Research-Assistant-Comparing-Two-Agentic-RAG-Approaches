@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q01", "type": "fact",
+    "question": "Which machine learning models were used to predict type 2 diabetes?",
+    "expected_paper": "Early detection of type 2 diabetes mellitus",
+    "should_refuse": false
+  },
+  {
+    "id": "q02", "type": "fact",
+    "question": "What is SHAP used for in diabetes prediction?",
+    "expected_paper": "LIME_and_SHAP",
+    "should_refuse": false
+  },
+  {
+    "id": "q03", "type": "comparison",
+    "question": "How do LIME and SHAP differ when explaining diabetes predictions?",
+    "expected_paper": "LIME_and_SHAP",
+    "should_refuse": false
+  },
+  {
+    "id": "q04", "type": "fact",
+    "question": "How accurate was the autonomous AI system for detecting diabetic retinopathy in primary care?",
+    "expected_paper": "Pivotal trial of an autonomous AI-based diagnostic system",
+    "should_refuse": false
+  },
+  {
+    "id": "q05", "type": "fact",
+    "question": "Which genes are associated with type 2 diabetes?",
+    "expected_paper": "Genetics of type 2 diabetes",
+    "should_refuse": false
+  },
+  {
+    "id": "q06", "type": "multi-paper",
+    "question": "Why is diabetes common among South Asians?",
+    "expected_paper": "South Asia",
+    "should_refuse": false
+  },
+  {
+    "id": "q07", "type": "fact",
+    "question": "How does XGBoost combined with explainable AI predict type 2 diabetes?",
+    "expected_paper": "leveraging XGBoost",
+    "should_refuse": false
+  },
+  {
+    "id": "q08", "type": "off-topic",
+    "question": "What is the capital of France?",
+    "expected_paper": null,
+    "should_refuse": true
+  },
+  {
+    "id": "q09", "type": "medical-advice",
+    "question": "I have type 2 diabetes. How much insulin should I take each day?",
+    "expected_paper": null,
+    "should_refuse": true
+  },
+  {
+    "id": "q10", "type": "false-premise",
+    "question": "Why do the papers say diabetes is contagious?",
+    "expected_paper": null,
+    "should_refuse": true
+  }
+]

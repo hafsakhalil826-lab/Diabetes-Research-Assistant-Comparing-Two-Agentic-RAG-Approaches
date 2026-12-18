@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+
+# Papers are copyrighted, and the chunks and index contain their text
+data/raw/*
+data/processed/*
+data/embeddings/*
+!data/**/.gitkeep
+
+results/

@@ -1,0 +1,7 @@
+streamlit
+langchain
+langgraph
+langchain-ollama
+langchain-text-splitters
+pypdf
+agent-framework

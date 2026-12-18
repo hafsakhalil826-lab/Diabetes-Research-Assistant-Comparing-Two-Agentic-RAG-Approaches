@@ -1,0 +1,7 @@
+[theme]
+base = "light"
+primaryColor = "#1D4E89"              # deep clinical blue: buttons, links, focus
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F6FB"  # pale blue: sidebar, inputs, expanders
+textColor = "#1B2A41"                 # dark navy text, softer than black
+font = "sans serif"
