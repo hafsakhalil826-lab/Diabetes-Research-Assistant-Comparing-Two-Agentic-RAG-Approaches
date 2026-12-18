@@ -1,5 +1,8 @@
 # Diabetes Research Assistant: Comparing Two Agentic RAG Approaches
 <img width="1920" height="1093" alt="1" src="https://github.com/user-attachments/assets/7a71f870-986e-44dd-a685-3d26d024f2c6" />
+<img width="1920" height="1091" alt="2" src="https://github.com/user-attachments/assets/f620dff3-2712-4a09-9f79-36d1e0d1b8cb" />
+<img width="1920" height="1098" alt="3" src="https://github.com/user-attachments/assets/4d73e4a6-c4fd-4e7b-adf6-a96011b42686" />
+<img width="1920" height="1099" alt="4" src="https://github.com/user-attachments/assets/090df6d9-96fb-429b-ad7e-d86e210b5936" />
 
 A question-answering assistant for diabetes research papers. Two agents answer every question side by side, with paper and page citations, and each answer is checked automatically. Everything runs locally with [Ollama](https://ollama.com), so no API key is needed.
 
